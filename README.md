@@ -14,4 +14,3 @@ My research internships have taken me to Meta AI and StepFun for 3D generation, 
 - [**SweetDreamer**](https://github.com/liyuuuu98/SweetDreamer) · [ICLR 2024](https://arxiv.org/abs/2310.02596) — Improves multi-view consistency in text-to-3D generation.
 - [**Sin3DGen**](https://github.com/liyuuuu98/Sin3DGen) · [CVPR 2023](https://arxiv.org/abs/2304.12670) — Generates and edits 3D scenes from a single example.
 - [**GenMM**](https://github.com/liyuuuu98/GenMM) · [ACM TOG / SIGGRAPH 2023](https://arxiv.org/abs/2306.00378) — Synthesizes new motions from one or a few examples.
-- [**MoCo-Flow**](https://github.com/liyuuuu98/MoCo_Flow) · [Eurographics 2022](https://arxiv.org/abs/2106.04477) — Reconstructs dynamic humans from monocular video.
