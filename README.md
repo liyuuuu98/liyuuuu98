@@ -10,10 +10,10 @@ My research internships have taken me to Meta AI and StepFun for 3D generation, 
 
 ### 3D Asset and Mesh Generation
 
-- [**MeshFlow**](https://github.com/facebookresearch/meshflow) · [CVPR 2026 Highlight](https://arxiv.org/abs/2606.04621) · First author — Generates meshes with explicit connectivity in about a second.
-- [**CraftsMan3D**](https://github.com/HKUST-SAIL/CraftsMan3D) · [CVPR 2025 Oral](https://arxiv.org/abs/2405.14979) · Core contributor — 3D diffusion with interactive mesh refinement.
-- [**Step1X-3D**](https://github.com/stepfun-ai/Step1X-3D) · [2025 technical report](https://arxiv.org/abs/2505.07747) — Contributed watertight mesh preprocessing and sharp-edge sampling.
-- [**SweetDreamer**](https://github.com/liyuuuu98/SweetDreamer) · [ICLR 2024](https://arxiv.org/abs/2310.02596) · First author — Improves multi-view consistency in text-to-3D generation.
+- [**MeshFlow**](https://github.com/facebookresearch/meshflow) · [CVPR 2026 Highlight](https://arxiv.org/abs/2606.04621) — Generates meshes with explicit connectivity in about a second.
+- [**CraftsMan3D**](https://github.com/HKUST-SAIL/CraftsMan3D) · [CVPR 2025 Oral](https://arxiv.org/abs/2405.14979) — 3D diffusion with interactive mesh refinement.
+- [**Step1X-3D**](https://github.com/stepfun-ai/Step1X-3D) · [2025 technical report](https://arxiv.org/abs/2505.07747) — Open framework for controllable generation of textured 3D assets.
+- [**SweetDreamer**](https://github.com/liyuuuu98/SweetDreamer) · [ICLR 2024](https://arxiv.org/abs/2310.02596) — Improves multi-view consistency in text-to-3D generation.
 
 ### 3D Scene Generation
 
